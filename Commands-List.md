@@ -4,8 +4,15 @@
 ## 2016
 
 ```bash
-root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal//FHWW_NLO_2016_Hadded_2/nodecHHH1_GluGluToHHTo2G4Q.root\")"
-root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHZZ_NLO_2016_Hadded/nodecHHH1_GluGluToHHTo2G2ZTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHWW_NLO_2016_Hadded_2/GluGluToHHTo2G4Q_node_cHHH0_2016.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHWW_NLO_2016_Hadded_2/GluGluToHHTo2G4Q_node_cHHH1_2016.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHWW_NLO_2016_Hadded_2/GluGluToHHTo2G4Q_node_cHHH5_2016.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHWW_NLO_2016_Hadded_2/GluGluToHHTo2G4Q_node_cHHH2p45_2016.root\")"
+
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHZZ_NLO_2016_Hadded/GluGluToHHTo2G2ZTo2G4Q_node_cHHH0_2016.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHZZ_NLO_2016_Hadded/GluGluToHHTo2G2ZTo2G4Q_node_cHHH1_2016.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHZZ_NLO_2016_Hadded/GluGluToHHTo2G2ZTo2G4Q_node_cHHH5_2016.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHZZ_NLO_2016_Hadded/GluGluToHHTo2G2ZTo2G4Q_node_cHHH2p45_2016.root\")"
 
 root -l -b -q "ReRunFHJetSelection_Data.C(true, \"/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Data_Trees_2016_Hadded_Combined/allData.root\")"
 
@@ -18,8 +25,15 @@ root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/a/atishelm/ntuples/HHWWgg
 ## 2017
 
 ```bash
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/FH_NLO_2017_Hadded/nodecHHH0_GluGluToHHTo2G4Q.root\")"
 root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/FH_NLO_2017_Hadded/nodecHHH1_GluGluToHHTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/FH_NLO_2017_Hadded/nodecHHH5_GluGluToHHTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/FH_NLO_2017_Hadded/nodecHHH2p45_GluGluToHHTo2G4Q.root\")"
+
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/FHZZ_NLO_2017_Hadded/nodecHHH0_GluGluToHHTo2G2ZTo2G4Q.root\")"
 root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/FHZZ_NLO_2017_Hadded/nodecHHH1_GluGluToHHTo2G2ZTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/FHZZ_NLO_2017_Hadded/nodecHHH5_GluGluToHHTo2G2ZTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/FHZZ_NLO_2017_Hadded/nodecHHH2p45_GluGluToHHTo2G2ZTo2G4Q.root\")"
 
 root -l -b -q "ReRunFHJetSelection_Data.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2017/Data_2017_Hadded_Combined/allData.root\")"
 
@@ -33,8 +47,15 @@ root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/a/atishelm/ntuples/HHWWgg
 ## 2018
 
 ```bash
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/FH_NLO_2018_Hadded/nodecHHH0_GluGluToHHTo2G4Q.root\")"
 root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/FH_NLO_2018_Hadded/nodecHHH1_GluGluToHHTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/FH_NLO_2018_Hadded/nodecHHH5_GluGluToHHTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/FH_NLO_2018_Hadded/nodecHHH2p45_GluGluToHHTo2G4Q.root\")"
+
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/FHZZ_NLO_2018_Hadded/nodecHHH0_GluGluToHHTo2G2ZTo2G4Q.root\")"
 root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/FHZZ_NLO_2018_Hadded/nodecHHH1_GluGluToHHTo2G2ZTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/FHZZ_NLO_2018_Hadded/nodecHHH5_GluGluToHHTo2G2ZTo2G4Q.root\")"
+root -l -b -q "ReRunFHJetSelection.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/FHZZ_NLO_2018_Hadded/nodecHHH2p45_GluGluToHHTo2G2ZTo2G4Q.root\")"
 
 root -l -b -q "ReRunFHJetSelection_Data.C(true, \"/eos/user/l/lipe/flashgg/ntuple/2018/Data_2018_Hadded_Combined/allData.root\")"
 
