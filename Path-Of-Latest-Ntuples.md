@@ -13,8 +13,10 @@
 
 ## 2017
 
-1. WW: `/eos/user/l/lipe/flashgg/ntuple/2017/FH_NLO_2017_Hadded/nodecHHH1_GluGluToHHTo2G4Q.root`
-2. ZZ: `/eos/user/l/lipe/flashgg/ntuple/2017/FHZZ_NLO_2017_Hadded/nodecHHH1_GluGluToHHTo2G2ZTo2G4Q.root`
+1. WW NLO: `/eos/user/l/lipe/flashgg/ntuple/2017/FH_NLO_2017_Hadded/nodecHHH1_GluGluToHHTo2G4Q.root`
+2. ZZ NLO: `/eos/user/l/lipe/flashgg/ntuple/2017/FHZZ_NLO_2017_Hadded/nodecHHH1_GluGluToHHTo2G2ZTo2G4Q.root`
+3. ZZ LO Samples: `/eos/user/l/lipe/ntuple/2017/Signal/FHZZ_LO_2017_Hadded`
+3. WW LO Samples: ``
 3. Data: `/eos/user/l/lipe/flashgg/ntuple/2017/Data_2017_Hadded_Combined/allData.root`
 4. Single Higgs backgrounds:
    1. `/eos/user/a/atishelm/ntuples/HHWWgg_flashgg/January_2021_Production/2017/Single_H_2017_Hadded/GluGluHToGG.root`
