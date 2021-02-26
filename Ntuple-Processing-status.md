@@ -7,7 +7,7 @@
 |       | NLO WW        | Running   | `/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHWW_NLO_2016`              |
 |       | NLO ZZ        | Running   | `/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHZZ_NLO_2016`              |
 |       | Single Higgs  | Running   | `/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Single_H_2016/`              |
-|       | Data          | Running   | `/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Data_Trees_2016`              |
+|       | Data          | Done      | `/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Data_Trees_2016`              |
 |       | Backgrounds   |           |               |
 |2017   | LO WW         | Running   |               |
 |       | LO ZZ         | Done      |   `/eos/user/l/lipe/ntuple/2017/Signal/FHZZ_LO_2017_Hadded`            |
