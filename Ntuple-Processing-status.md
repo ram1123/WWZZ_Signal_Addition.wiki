@@ -1,7 +1,7 @@
 # With 10 good jets for main as well as systematics
 
-|Year   |Sample         | Status    | Output Path   |
-|---    |---            |---        |---            |
+|Year   |Sample         | Status    | Output Path   | Command |
+|---    |---            |---        |---            |--       |
 |2016   | LO WW         | Done      |  `/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHWW_LO_2016_noPdfWeight/`             |
 |       | LO ZZ         | Done      |   `/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHZZ_LO_2016_noPdfWeight/`            |
 |       | NLO WW        | Done      | `/eos/user/r/rasharma/post_doc_ihep/double-higgs/ntuples/January_2021_Production/2016/Signal/FHWW_NLO_2016`              |
